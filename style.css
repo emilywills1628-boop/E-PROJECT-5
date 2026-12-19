@@ -1,0 +1,612 @@
+
+body {
+    /* margin: 0;
+    padding: 0; */
+    background-color: #F3EBDD;
+}
+
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    background-color: #F3EBDD;
+    padding: 0px 10px;
+    box-sizing: border-box;
+    position: static;
+
+    border: 3px solid #6B8F71; /* SAGE GREEN BORDER */
+    border-radius: 20px;       /* NAVBAR ROUND CORNERS */
+}
+
+.logo img {
+    width: 200px;
+    height: auto;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #030906;
+    font-size: 23px;
+    padding: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #6B8F71;
+    background-color: #1B2A22;
+    border-radius: 50px;
+}
+nav ul li a:focus {
+    color: #F3EBDD;
+    background-color: #6B8F71;
+    border-radius: 20px;
+}
+                                        /* hooomeee section start */
+
+                                        
+#home {
+    position: relative;
+    width: 100%;
+    height: 500px;
+}
+
+section img{
+     
+    width: 100%;
+    height: 500px;
+    border-radius: 20px;
+    border-color: solid;
+}
+
+.home-text{
+    position: absolute;
+  
+    top: 50px;
+    left: 10px;
+
+}
+
+
+  
+.home-text h1{
+    font-size: 80px;
+    font-weight: bold;
+color: #273b2e;
+margin-top: 5px;
+margin-left: 1px;
+
+}
+
+
+.home-text h2 {
+    font-size: 45px;       /* PARAGRAPH SIZE */
+   font-style: italic;
+    margin: 0;
+    color: #030906;
+    font-weight: bolder;
+  margin-left: 15px;
+   margin-top: 50px;
+} 
+                            
+                                         /* aboutt introo start  */
+
+.about-intro {
+    background: #F3EBDD;
+    text-align: center;
+
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.about-intro h2 {
+      color: #abb8ad;
+    font-size: 48px;
+    margin: 0 0 10px;
+    background-color: #34483B;
+    display: inline-block;
+    border: 4px solid #121312;
+      padding: 12px 25px;
+    border-radius: 25px;
+
+}
+
+.about-intro p {
+    color: #030906;
+    font-size: 30px;
+    font-style: italic;
+}
+
+                                              /* aboutt section start  */
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    /* padding-top: 100px; */
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+.about-text {
+   flex: 1;
+    height: 480px;
+    box-sizing: border-box;
+    background-color: #E5DCCB;
+    border: 4px solid #6B8F71;
+    border-radius: 20px;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+.about-text h1 {
+    color: #6B8F71;
+    font-size: 70px;
+    text-align: center;
+    font-weight: 900;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    margin-top: -30px;
+
+}
+
+.about-text p {
+    color: #1B2A22;
+    font-size: 30px;
+  text-align: center;
+    line-height: 1.7;
+    font-style: italic;
+    font-weight: 500;
+    margin: 0;
+}
+
+.about-image {
+    flex: 1;
+
+ 
+    height: 480px;
+
+    min-width: 0;
+    border: 4px solid #6B8F71;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.explore-btn {
+    font-size: 20px;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #34483B;
+    color: #eee8e8;
+     text-align: center;
+    border-radius: 25px;
+}
+                                   /* safety-intro */
+   .safety-intro {
+    background: #F3EBDD;
+    text-align: center;
+
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.safety-intro h1 {
+    color: #abb8ad;
+    font-size: 48px;
+    margin: 0 0 px;
+    background-color: #34483B;
+    display: inline-block;
+    border: 4px solid #121312;
+      padding: 12px 25px;
+    border-radius: 25px;
+}
+
+.safety-intro p {
+    color: #030906;
+    font-size: 30px;
+    font-style: italic;
+    margin-top: 10px;
+}
+
+
+                                          /* safety start */
+.safety {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+
+    padding-left: 35px;
+    padding-right: 35px;
+}
+
+.safety-text {
+   flex: 1;
+    height: 480px;
+    box-sizing: border-box;
+    background-color: #E5DCCB;
+    border: 4px solid #6B8F71;
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+.safety-text h1 {
+    color: #6B8F71;
+    font-size: 90px;
+    text-align: center;
+    font-weight: 900;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    margin-top: -15px;
+
+}
+
+.safety-text p {
+    color: #1B2A22;
+    font-size: 30px;
+  text-align: center;
+    line-height: 1.7;
+    font-style: italic;
+    font-weight: 500;
+    margin: 0;
+}
+                                   
+                                       /* Records-intro */
+
+ .Records-intro{
+        background: #F3EBDD;
+    text-align: center;
+
+    padding-top: 15px;
+    padding-bottom: 15px;
+ }
+.Records-intro h1{
+    color: #abb8ad;
+    font-size: 48px;
+    margin: 0 0 10px;
+    background-color: #34483B;
+    display: inline-block;
+    border: 4px solid #121312;
+      padding: 12px 25px;
+    border-radius: 25px;
+   
+}
+
+.Records-intro p{
+    color: #030906;
+    font-size: 30px;
+    font-style: italic;
+    }
+                               /* record-image */
+
+.records{
+        display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+
+    padding-left: 35px;
+    padding-right: 35px;
+}
+.record-image{
+  
+         flex: 1;
+    height: 480px;
+    min-width: 0;
+    border: 4px solid #6B8F71;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.record-image img{
+        width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+                                  
+                                   /* record text */
+
+
+.record-text{
+   flex: 1;
+    height: 480px;
+    box-sizing: border-box;
+    background-color: #E5DCCB;
+    border: 4px solid #6B8F71;
+    border-radius: 20px;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.record-text h1{
+    color: #6B8F71;
+    font-size: 60px;
+    text-align: center;
+    font-weight: 900;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    margin-top: -25px;
+    }
+    
+    .record-text p{
+        color: #1B2A22;
+    font-size: 25px;
+  text-align: center;
+    line-height: 1.7;
+    font-style: italic;
+    font-weight: 500;
+    margin: 0;
+    } 
+      
+                                       /* records button */
+ .records-btn{ 
+    font-size: 20px;
+     
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #34483B;
+    color: #eee8e8;
+     text-align: center;
+    border-radius: 25px;
+}
+                
+                                      /* club introo */
+
+                    
+.clubs-intro{
+     
+    text-align: center;
+
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.clubs-intro h1{
+    color: #abb8ad;
+    font-size: 48px;
+    /* margin: 0 0 10px; */
+    background-color: #34483B;
+    display: inline-block;
+    border: 4px solid #121312;
+      padding: 12px 25px;
+    border-radius: 25px;
+        margin-top: 20px;
+}
+
+
+
+.clubs-intro p{
+ color: #030906;
+    font-size: 30px;
+    font-style: italic;
+    margin-top: -10px;
+}
+
+.club{
+      display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    /* padding-top: 100px; */
+    padding-left: 25px;
+    padding-right: 25px;
+
+}
+
+.club-text{
+   flex: 1;
+    height: 480px;
+    box-sizing: border-box;
+    background-color: #E5DCCB;
+    border: 4px solid #6B8F71;
+    border-radius: 20px;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+.club-text h1{
+    color: #6B8F71;
+    font-size: 65px;
+    text-align: center;
+    font-weight: 900;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    margin-top: -20px;
+
+}
+
+.club-text p{
+    color: #1B2A22;
+    font-size: 25px;
+  text-align: center;
+    line-height: 1.7;
+    font-style: italic;
+    font-weight: 500;
+    margin: 0;
+}
+
+.club-images{
+        flex: 1;
+    height: 480px;
+    min-width: 0;
+    border: 4px solid #6B8F71;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.club-images img{
+         width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+                                            /* mountaneering intro */
+
+.mountaineering-intro{
+
+        text-align: center;
+
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.mountaineering-intro h1{
+    color: #abb8ad;
+    font-size: 48px;
+ 
+    background-color: #34483B;
+    display: inline-block;
+    border: 4px solid #121312;
+      padding: 12px 25px;
+    border-radius: 25px;
+        margin-top: 20px;
+}
+
+.mountaineering-intro p{
+ color: #030906;
+    font-size: 30px;
+    font-style: italic;
+    margin-top: -10px;
+}  
+                     
+                                 /* mountaneerig secttion strt  */
+#Mountaineering {
+    position: relative;
+    width: 100%;
+    height: 550px; /* SECTION HEIGHT */
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+/* Background Image */
+#Mountaineering img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* LEFT CREAM GRADIENT */
+#Mountaineering::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right,
+        #F5F1E6 0%,
+      
+     
+        transparent 75%);
+  
+}
+
+/* TEXT POSITION */
+.mountaineering-text {
+    position: absolute;
+    top: 40%;       /* UP / DOWN */
+    left: 4%;       /* LEFT / RIGHT */
+    width: 70%;     /* TEXT WIDTH */
+    transform: translateY(-50%);
+    z-index: 2;
+    color: #344B3D;
+}
+
+/* HEADING */
+.mountaineering-text h1 {
+    font-size: 80px; /* HEADING SIZE */
+    line-height: 1.1;
+    color: #6B8F71;
+    font-weight: 900;
+    /* margin: 0 0 20px; */
+    margin-top: 60px;
+}
+
+/* PARAGRAPH */
+.mountaineering-text p {
+    font-size: 35px; /* TEXT SIZE */
+    line-height: 1.6; /* LINE GAP */
+    font-style: italic;
+    color: #030906;
+    font-weight: 600;
+    margin: 0;
+}
+
+
+/* Gallery Background */
+#Gallery {
+    background-color: #F3EBDD;
+    padding: 30px;
+    text-align: center;
+}
+
+/* Gallery Heading */
+#Gallery h1 {
+    color: #6B8F71;
+    font-size: 45px;
+}
+
+#Gallery p {
+    color: #1B2A22;
+    font-style: italic;
+}
+
+/* All Boxes */
+#box1, #box2, #box3, #box4, #box5, #box6 {
+    display: inline-block;
+    width: 30%;
+    background-color: #E5DCCB;
+    border: 3px solid #6B8F71;
+    border-radius: 20px;
+    margin: 10px;
+    overflow: hidden;
+}
+
+/* Images */
+#Gallery img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Box Headings */
+#Gallery h2 {
+    color: #34483B;
+    font-size: 22px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    #box1, #box2, #box3, #box4, #box5, #box6 {
+        width: 44%;
+        margin: 5px;
+    }
+
+    #Gallery img {
+        height: 130px;
+    }
+}
